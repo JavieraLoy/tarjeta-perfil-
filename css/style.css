@@ -55,12 +55,13 @@ span:hover {
 .badge-online {
     position: absolute;
     top: 20%;
-    right: 67%;
+    right: 15%;
     transform: translate(-50%, -50%);
     width: 25px;
     height: 25px;
     background: #75f322;
     border-radius: 50%;
+    border: 3px solid #fff;
 }
 /*estilos tipograficos*/
 h2, p {
